@@ -1,11 +1,11 @@
 {
-  "version": "1.0.130",
-  "versionCode": 147,
-  "apk_name": "Kids_Child_App_1.0.130.apk",
-  "primary_url": "https://download.kidsparentalcontrol.online/Kids_Child_App_Release.apk?v=0a233d80",
+  "version": "1.0.131",
+  "versionCode": 148,
+  "apk_name": "Kids_Child_App_1.0.131.apk",
+  "primary_url": "https://download.kidsparentalcontrol.online/Kids_Child_App_Release.apk?v=6a552275",
   "fallback_url": "https://download.kidsparentalcontrol.online/Kids_Child_App_Release.apk",
-  "file_size": 68234144,
-  "sha256": "0a233d80e8c3db4aba80a77cebd5d4354015d96393b6acf59e5de8931acdc567",
+  "file_size": 68232664,
+  "sha256": "6a552275665f17d6306521038395bbc5fafd31dfe293c96d6cc619de48dee907",
   "cert_sha256": "33c5f4af3dc8cd02e3f9e8b5471cfad022d2865fdbd5e06ec67ad0dd632a43bc",
-  "updated_at": "2026-12-11T10:53:05Z"
+  "updated_at": "2026-12-11T15:38:16Z"
 }
